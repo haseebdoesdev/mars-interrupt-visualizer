@@ -1,0 +1,32 @@
+plugins {
+    id 'java'
+}
+
+group = 'mars.tools.visualizer'
+version = '1.0.0'
+
+java {
+    toolchain {
+        languageVersion = JavaLanguageVersion.of(17)
+    }
+}
+
+compileJava {
+    options.release = 11
+}
+
+repositories {
+    mavenCentral()
+}
+
+dependencies {
+    compileOnly files('libs/Mars.jar')
+}
+
+jar {
+    archiveBaseName = 'mars-exception-visualizer'
+    duplicatesStrategy = DuplicatesStrategy.EXCLUDE
+    from(sourceSets.main.output) {
+        include 'mars/tools/**'
+    }
+}
