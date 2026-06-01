@@ -141,7 +141,7 @@ mars-interrupt-visualizer/
 
 ## Authors
 
-COMSATS University Islamabad — Computer Organization & Assembly Language project:
+COMSATS University Islamabad — Introduction to Computer Architecture project:
 
 - Abdul Haseeb (FA23-BCS-120)
 - Adil Ashfaq (FA23-BCS-123)
